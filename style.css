@@ -1,0 +1,66 @@
+/* mostly grabbed from the javascript css slide in the WebDev */
+body {
+    font: 90% Arial, Helvetica, sans-serif;
+    margin: 20px; 
+    padding-top: 50px;
+}
+
+.word_selection{
+    background-color:lightgray;
+    padding:30px;
+    width: 600px;
+}
+
+h1,h2{
+    color:black;
+    text-align: center;
+}
+/* Mad libs field area */
+
+.mad-lib-words{
+    width:30em;
+    color: indigo;
+    font-size: medium;
+}
+
+label {
+    color:indigo;
+    float: left;
+    width: 10em;
+    text-align: right;
+    font-weight: bold;
+}  
+
+input {
+    width: 15em;
+    margin-left: 1em;
+    margin-bottom: .5em;
+}
+
+button {
+    width: 100px;
+    box-shadow: 2px 2px 0 navy; 
+    background-color: navy;
+    color:beige;
+ }
+/* story area */
+ #story{
+    font-family: 'Courier New', Courier, monospace;
+    border-top: solid 2px black;
+    padding: 10px;
+ }
+
+ .hidden{
+    display: none;
+ }
+
+ .inserted-word {
+
+    color:midnightblue;
+    font-size: 1.1em; 
+    font-weight: bold;
+    text-decoration: underline; 
+    padding: 0 2px;
+}
+
+

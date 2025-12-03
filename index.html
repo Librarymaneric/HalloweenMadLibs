@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Halloween Mad Libs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <!--Creating the word selection section-->
+    <div class="word_selection">
+    
+       <h1> Welcome to Eric's Halloween Mad Libs!</h1>
+       <p>Please enter in a word in the corresponding boxes and then press Submit to generate your Halloween Mad Libs.</p>
+    <!--The item requests and fields for the mad libs-->
+    <div id="input-words">
+        <div class="mad-lib-words">
+        <label for="5-person">Person: </label>
+        <input type="text" id="5-person">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="12-color">Color: </label>
+        <input type="text" id="12-color">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="3-number">A Number: </label>
+        <input type="number" id="3-number">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="15-clothing">Clothing Item: </label>
+        <input type="text" id="15-clothing">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="7-adjective">Adjective: </label>
+        <input type="text" id="7-adjective">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="1-scary">A Scary Thing: </label>
+        <input type="text" id="1-scary">
+         </div>
+
+        <div class="mad-lib-words">
+        <label for="10-thing">Thing: </label>
+        <input type="text" id="10-thing">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="17-thing">Thing: </label>
+        <input type="text" id="17-thing">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="2-adjective">Adjective: </label>
+        <input type="text" id="2-adjective">
+        </div>
+
+        <div class="mad-lib-words">
+        <label for="9-animal">Animal: </label>
+        <input type="text" id="9-animal">
+                </div>
+
+        <div class="mad-lib-words">
+        <label for="14-verb">Verb (Past Tense): </label>
+        <input type="text" id="14-verb">
+                </div>
+
+        <div class="mad-lib-words">
+        <label for="6-food">Food: </label>
+        <input type="text" id="6-food">
+                </div>
+
+        <div class="mad-lib-words">
+        <label for="11-thing">Thing (Plural): </label>
+        <input type="text" id="11-thing">
+                </div>
+
+        <div class="mad-lib-words">
+        <label for="4-verb">Verb: </label>
+        <input type="text" id="4-verb">
+                </div>
+
+        <div class="mad-lib-words">
+        <label for="16-number">A Number: </label>
+        <input type="number" id="16-number">
+                </div>
+
+        <div class="mad-lib-words">
+        <label for="8-monster">A Monster: </label>
+        <input type="text" id="8-monster">
+                </div>
+
+        <div class="mad-lib-words">
+        <label for="13-verb">Verb: </label>
+        <input type="text" id="13-verb">
+                </div>
+    
+        <button onclick="makeMadLibs()">Generate Mad Lib</button>
+    </div>
+<!--The story generation that is hidden-->
+        <div id="story" class="hidden">
+                <h2>Your Halloween Mad Libs</h2>
+                <p id="story-text"></p>
+                <button onclick="resetForm()">Start Over</button> 
+        </div>
+   </div> 
+   <!--calling the javascript now that we have all our elements-->
+   <script src="script.js"></script>
+</body>
+</html>
